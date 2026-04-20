@@ -1,0 +1,33 @@
+{
+  "src": [
+    "pages/SplashPage",
+    "pages/MainTabPage",
+    "pages/PotDetailPage",
+    "pages/CheckInPage",
+    "pages/AddPotPage",
+    "pages/SettingsPage",
+    "pages/MembershipPage",
+    "pages/KnowledgePage",
+    "pages/ShapeWikiPage",
+    "pages/ClayWikiPage",
+    "pages/CraftsmanWikiPage",
+    "pages/CraftsmanDetailPage",
+    "pages/TitleGuidePage",
+    "pages/StatsPage",
+    "pages/CertificatePage",
+    "pages/PolishVideoPage",
+    "pages/ThemePage",
+    "pages/AboutPage",
+    "pages/CloudBackupPage",
+    "pages/AgreementPage",
+    "pages/AIPotPage",
+    "pages/LineagePage",
+    "pages/ShapeGraphPage",
+    "pages/ClayGraphPage",
+    "pages/FeatureTourPage",
+    "pages/IdentifyPotPage",
+    "pages/ExhibitionLabelPage",
+    "pages/GalleryPage",
+    "pages/SealCapturePage"
+  ]
+}

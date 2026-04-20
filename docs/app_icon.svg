@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <!-- 背景渐变 -->
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2C2018"/>
+      <stop offset="50%" stop-color="#1A100A"/>
+      <stop offset="100%" stop-color="#0F0B08"/>
+    </linearGradient>
+    <!-- 壶身渐变 -->
+    <linearGradient id="pot" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#D4AF7A"/>
+      <stop offset="40%" stop-color="#B8743D"/>
+      <stop offset="100%" stop-color="#5C3220"/>
+    </linearGradient>
+    <!-- 高光 -->
+    <radialGradient id="highlight" cx="40%" cy="35%" r="50%">
+      <stop offset="0%" stop-color="#E8D5AA" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#B8743D" stop-opacity="0"/>
+    </radialGradient>
+    <!-- 烫金文字渐变 -->
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F5E6C8"/>
+      <stop offset="50%" stop-color="#D4AF7A"/>
+      <stop offset="100%" stop-color="#B8743D"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 背景圆角方形 -->
+  <rect width="1024" height="1024" rx="220" ry="220" fill="url(#bg)"/>
+
+  <!-- 装饰圆环 -->
+  <circle cx="512" cy="480" r="320" fill="none" stroke="#B8743D" stroke-width="1" opacity="0.08"/>
+  <circle cx="512" cy="480" r="260" fill="none" stroke="#D4AF7A" stroke-width="0.5" opacity="0.06"/>
+
+  <!-- 壶身 -->
+  <ellipse cx="512" cy="500" rx="160" ry="180" fill="url(#pot)"/>
+  <!-- 壶身高光 -->
+  <ellipse cx="512" cy="500" rx="160" ry="180" fill="url(#highlight)"/>
+
+  <!-- 壶口 -->
+  <ellipse cx="512" cy="335" rx="90" ry="22" fill="#8C4A2B"/>
+  <ellipse cx="512" cy="332" rx="90" ry="22" fill="#A0633A"/>
+  <!-- 壶口内圈 -->
+  <ellipse cx="512" cy="332" rx="65" ry="15" fill="#5C3220"/>
+
+  <!-- 壶盖钮 -->
+  <ellipse cx="512" cy="305" rx="28" ry="12" fill="#C49558"/>
+  <ellipse cx="512" cy="302" rx="28" ry="12" fill="#D4AF7A"/>
+  <ellipse cx="512" cy="300" rx="14" ry="8" fill="#E8D5AA" opacity="0.6"/>
+
+  <!-- 壶嘴 -->
+  <path d="M 352 440 Q 290 410 270 360 Q 265 345 275 340 Q 285 335 295 348 Q 310 380 365 420 Z"
+        fill="url(#pot)" stroke="#8C4A2B" stroke-width="1"/>
+
+  <!-- 壶把 -->
+  <path d="M 672 420 Q 740 410 760 470 Q 775 520 750 570 Q 730 600 690 580"
+        fill="none" stroke="url(#pot)" stroke-width="32" stroke-linecap="round"/>
+  <!-- 壶把高光 -->
+  <path d="M 675 425 Q 735 418 752 472 Q 765 515 745 558"
+        fill="none" stroke="#D4AF7A" stroke-width="6" stroke-linecap="round" opacity="0.3"/>
+
+  <!-- 壶底 -->
+  <ellipse cx="512" cy="670" rx="130" ry="18" fill="#3A1F12"/>
+  <ellipse cx="512" cy="668" rx="130" ry="16" fill="#5C3220"/>
+
+  <!-- 壶身纹理线（包浆质感） -->
+  <path d="M 420 420 Q 510 400 600 430" fill="none" stroke="#E8D5AA" stroke-width="0.8" opacity="0.12"/>
+  <path d="M 400 480 Q 510 460 620 490" fill="none" stroke="#E8D5AA" stroke-width="0.8" opacity="0.1"/>
+  <path d="M 410 540 Q 510 520 610 550" fill="none" stroke="#E8D5AA" stroke-width="0.8" opacity="0.08"/>
+
+  <!-- 蒸汽 -->
+  <path d="M 480 290 Q 475 250 485 220 Q 490 200 480 180" fill="none" stroke="#D4AF7A" stroke-width="3" opacity="0.2" stroke-linecap="round"/>
+  <path d="M 512 285 Q 515 240 508 210 Q 505 185 515 160" fill="none" stroke="#D4AF7A" stroke-width="3.5" opacity="0.25" stroke-linecap="round"/>
+  <path d="M 544 290 Q 550 255 540 225 Q 535 205 545 185" fill="none" stroke="#D4AF7A" stroke-width="3" opacity="0.2" stroke-linecap="round"/>
+
+  <!-- 文字：壶记 -->
+  <text x="512" y="830" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif"
+        font-size="108" font-weight="700" fill="url(#gold)" letter-spacing="16">壶记</text>
+
+  <!-- 底部英文 -->
+  <text x="512" y="880" text-anchor="middle" font-family="Georgia, serif"
+        font-size="28" fill="#7A6F60" letter-spacing="6">H U J I</text>
+</svg>

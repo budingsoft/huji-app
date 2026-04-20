@@ -1,0 +1,11 @@
+{
+  "modelVersion": "5.0.0",
+  "name": "huji",
+  "version": "1.0.0",
+  "description": "壶记 - 紫砂养壶日记",
+  "dependencies": {},
+  "devDependencies": {
+    "@ohos/hypium": "1.0.21"
+  },
+  "dynamicDependencies": {}
+}

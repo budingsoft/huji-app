@@ -1,0 +1,16 @@
+{
+  "string": [
+    { "name": "module_desc", "value": "壶记主模块" },
+    { "name": "EntryAbility_desc", "value": "壶记主入口" },
+    { "name": "EntryAbility_label", "value": "壶记" },
+    { "name": "form_card_label", "value": "今日养壶" },
+    { "name": "form_card_desc", "value": "桌面快速打卡" },
+    { "name": "perm_camera_reason", "value": "用于为您的紫砂壶拍摄养壶照片" },
+    { "name": "perm_image_reason", "value": "用于读取/保存养壶照片" },
+    { "name": "splash_slogan", "value": "让每一把壶,都有自己的成长日记" },
+    { "name": "tab_home", "value": "首页" },
+    { "name": "tab_cabinet", "value": "壶柜" },
+    { "name": "tab_discover", "value": "发现" },
+    { "name": "tab_profile", "value": "我的" }
+  ]
+}

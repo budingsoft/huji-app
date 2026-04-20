@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1200">
+<title>壶记 - 应用介绍</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: #0a0705;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+  }
+
+  .card {
+    width: 1080px;
+    background: linear-gradient(160deg, #1a100a 0%, #0f0b08 40%, #1a130d 100%);
+    border-radius: 24px;
+    padding: 64px;
+    position: relative;
+    overflow: hidden;
+    border: 1px solid #33271d;
+  }
+
+  /* 装饰圆环 */
+  .card::before {
+    content: '';
+    position: absolute;
+    top: -120px;
+    right: -80px;
+    width: 400px;
+    height: 400px;
+    border-radius: 50%;
+    border: 1px solid rgba(212, 175, 122, 0.08);
+  }
+  .card::after {
+    content: '';
+    position: absolute;
+    bottom: -200px;
+    left: -100px;
+    width: 500px;
+    height: 500px;
+    border-radius: 50%;
+    border: 1px solid rgba(184, 116, 61, 0.06);
+  }
+
+  /* 顶部：名称 + 标语 */
+  .header {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    margin-bottom: 48px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .app-icon {
+    width: 96px;
+    height: 96px;
+    border-radius: 22px;
+    background: linear-gradient(135deg, #B8743D 0%, #5C3220 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 48px;
+    color: #F5EEE3;
+    flex-shrink: 0;
+    box-shadow: 0 8px 32px rgba(184, 116, 61, 0.3);
+  }
+
+  .app-title {
+    font-size: 52px;
+    font-weight: 700;
+    color: #F5EEE3;
+    letter-spacing: 4px;
+  }
+
+  .app-subtitle {
+    font-size: 18px;
+    color: #D4AF7A;
+    margin-top: 8px;
+    letter-spacing: 1px;
+  }
+
+  .app-pkg {
+    font-size: 14px;
+    color: #7A6F60;
+    margin-top: 6px;
+    font-family: monospace;
+  }
+
+  /* 简介区 */
+  .intro {
+    background: rgba(34, 25, 18, 0.8);
+    border-radius: 16px;
+    padding: 32px;
+    margin-bottom: 40px;
+    position: relative;
+    z-index: 1;
+    border: 1px solid #33271d;
+  }
+
+  .intro-title {
+    font-size: 20px;
+    font-weight: 600;
+    color: #D4AF7A;
+    margin-bottom: 16px;
+  }
+
+  .intro-text {
+    font-size: 16px;
+    color: #C5B8A5;
+    line-height: 1.8;
+  }
+
+  /* 功能网格 */
+  .features {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 40px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .feature {
+    background: rgba(34, 25, 18, 0.6);
+    border-radius: 14px;
+    padding: 24px;
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    border: 1px solid rgba(51, 39, 29, 0.6);
+  }
+
+  .feature-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    background: rgba(184, 116, 61, 0.15);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    flex-shrink: 0;
+    color: #D4AF7A;
+  }
+
+  .feature-name {
+    font-size: 16px;
+    font-weight: 600;
+    color: #F5EEE3;
+    margin-bottom: 4px;
+  }
+
+  .feature-desc {
+    font-size: 13px;
+    color: #7A6F60;
+    line-height: 1.5;
+  }
+
+  /* 技术标签 */
+  .tech-row {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .tech-tag {
+    font-size: 13px;
+    color: #B8743D;
+    background: rgba(184, 116, 61, 0.1);
+    border: 1px solid rgba(184, 116, 61, 0.25);
+    border-radius: 20px;
+    padding: 6px 16px;
+  }
+
+  /* 底部信息 */
+  .footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+    border-top: 1px solid #33271d;
+    padding-top: 32px;
+  }
+
+  .footer-left {
+    color: #7A6F60;
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .footer-right {
+    text-align: right;
+  }
+
+  .footer-brand {
+    font-size: 28px;
+    font-weight: 700;
+    color: #D4AF7A;
+    letter-spacing: 2px;
+  }
+
+  .footer-slogan {
+    font-size: 13px;
+    color: #7A6F60;
+    margin-top: 4px;
+  }
+
+  .highlight {
+    color: #D4AF7A;
+  }
+</style>
+</head>
+<body>
+
+<div class="card">
+  <!-- 顶部 -->
+  <div class="header">
+    <div class="app-icon">壶</div>
+    <div>
+      <div class="app-title">壶记</div>
+      <div class="app-subtitle">紫砂壶养护打卡 &middot; 让每一把壶都有自己的成长日记</div>
+      <div class="app-pkg">com.budinginfo.huji &middot; v1.0.0 &middot; HarmonyOS NEXT</div>
+    </div>
+  </div>
+
+  <!-- 应用简介 -->
+  <div class="intro">
+    <div class="intro-title">应用简介</div>
+    <div class="intro-text">
+      壶记是一款专为紫砂壶爱好者打造的 HarmonyOS NEXT 原生应用。帮助用户记录每一把壶的养护历程，通过每日打卡、照片时间轴、包浆对比等功能，让养壶过程可量化、可回顾、可分享。内置紫砂器型百科、泥料图鉴和工艺师资料，是壶友的数字化养壶助手。
+    </div>
+  </div>
+
+  <!-- 核心功能 -->
+  <div class="features">
+    <div class="feature">
+      <div class="feature-icon">&#9881;</div>
+      <div>
+        <div class="feature-name">壶藏管理</div>
+        <div class="feature-desc">完整记录每把壶的器型、泥料、工艺师、容量、来源等信息，支持封面照片和置顶收藏</div>
+      </div>
+    </div>
+    <div class="feature">
+      <div class="feature-icon">&#10003;</div>
+      <div>
+        <div class="feature-name">每日养护打卡</div>
+        <div class="feature-desc">记录泡茶种类、心境、养壶笔记与照片，自动统计连续打卡天数和养护排行</div>
+      </div>
+    </div>
+    <div class="feature">
+      <div class="feature-icon">&#9734;</div>
+      <div>
+        <div class="feature-name">包浆时间轴</div>
+        <div class="feature-desc">按时间线展示养护照片变化，参考图叠加引导拍摄角度，直观对比包浆进度</div>
+      </div>
+    </div>
+    <div class="feature">
+      <div class="feature-icon">&#9729;</div>
+      <div>
+        <div class="feature-name">数据备份</div>
+        <div class="feature-desc">支持本地 ZIP 导出导入与华为云端备份，换机无忧，数据永不丢失</div>
+      </div>
+    </div>
+    <div class="feature">
+      <div class="feature-icon">&#9733;</div>
+      <div>
+        <div class="feature-name">紫砂百科</div>
+        <div class="feature-desc">涵盖 20 种经典器型、15 种泥料图鉴、知名工艺师资料库，养壶知识一站查阅</div>
+      </div>
+    </div>
+    <div class="feature">
+      <div class="feature-icon">&#9635;</div>
+      <div>
+        <div class="feature-name">元服务卡片</div>
+        <div class="feature-desc">桌面 2x2 / 2x4 卡片，一键打卡入口与养护数据概览，无需打开应用</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 技术标签 -->
+  <div class="tech-row">
+    <span class="tech-tag">HarmonyOS NEXT</span>
+    <span class="tech-tag">ArkTS + ArkUI</span>
+    <span class="tech-tag">API 12+</span>
+    <span class="tech-tag">Stage Model</span>
+    <span class="tech-tag">AGC 云服务</span>
+    <span class="tech-tag">IAP 应用内购</span>
+    <span class="tech-tag">华为账号登录</span>
+    <span class="tech-tag">元服务卡片</span>
+  </div>
+
+  <!-- 底部 -->
+  <div class="footer">
+    <div class="footer-left">
+      开发者：无锡布丁信息计算有限公司<br>
+      包名：com.budinginfo.huji<br>
+      目标设备：手机 / 平板 / 折叠屏<br>
+      最低 API：12（HarmonyOS NEXT）
+    </div>
+    <div class="footer-right">
+      <div class="footer-brand">壶记</div>
+      <div class="footer-slogan">让每一把壶，都有自己的成长日记</div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

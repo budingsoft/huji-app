@@ -1,0 +1,16 @@
+{
+  "string": [
+    { "name": "module_desc", "value": "HuJi main module" },
+    { "name": "EntryAbility_desc", "value": "HuJi entry" },
+    { "name": "EntryAbility_label", "value": "HuJi" },
+    { "name": "form_card_label", "value": "Today's Pot" },
+    { "name": "form_card_desc", "value": "Quick check-in widget" },
+    { "name": "perm_camera_reason", "value": "Used for capturing pot photos" },
+    { "name": "perm_image_reason", "value": "Used for reading/saving pot photos" },
+    { "name": "splash_slogan", "value": "Every pot deserves a diary" },
+    { "name": "tab_home", "value": "Home" },
+    { "name": "tab_cabinet", "value": "Cabinet" },
+    { "name": "tab_discover", "value": "Discover" },
+    { "name": "tab_profile", "value": "Me" }
+  ]
+}

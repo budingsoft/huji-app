@@ -1,0 +1,6 @@
+{
+  "name": "libvideoencoder.so",
+  "types": "./index.d.ts",
+  "version": "1.0.0",
+  "description": "Native MP4 video encoder using OH AVCodec"
+}

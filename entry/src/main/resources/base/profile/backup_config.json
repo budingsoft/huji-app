@@ -1,0 +1,14 @@
+{
+  "allowToBackupRestore": true,
+  "fullBackupOnly": false,
+  "includes": [
+    "/data/storage/el2/base/files/",
+    "/data/storage/el2/base/preferences/"
+  ],
+  "excludes": [
+    "/data/storage/el2/base/files/cache/",
+    "/data/storage/el2/base/files/tmp/",
+    "/data/storage/el2/base/cache/",
+    "/data/storage/el2/base/temp/"
+  ]
+}

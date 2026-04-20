@@ -1,0 +1,25 @@
+{
+  "forms": [
+    {
+      "name": "HuJiCard",
+      "displayName": "$string:form_card_label",
+      "description": "$string:form_card_desc",
+      "src": "./ets/widget/pages/HuJiCard.ets",
+      "uiSyntax": "arkts",
+      "window": {
+        "designWidth": 720,
+        "autoDesignWidth": true
+      },
+      "colorMode": "auto",
+      "isDefault": true,
+      "updateEnabled": true,
+      "scheduledUpdateTime": "08:00",
+      "updateDuration": 1,
+      "defaultDimension": "2*2",
+      "supportDimensions": ["2*2", "2*4"],
+      "formConfigAbility": "ability://EntryAbility",
+      "dataProxyEnabled": false,
+      "isDynamic": true
+    }
+  ]
+}
